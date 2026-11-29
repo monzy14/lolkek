@@ -4,8 +4,8 @@
 
 ## Запуск
 ```
-git clone <ссылка на репозиторий>
-cd maze_game
+git clone https://github.com/monzy14/lolkek.git
+cd lolkek
 python main.py
 ```
 Нужен Python 3.8+.
